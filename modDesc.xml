@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="94">
+
+    <author>LSFactoryMODS</author>
+	
+    <version>1.0.1.0</version>
+	
+    <title>
+        <de>Ballenlager</de>
+        <en>Bale Storage</en>
+        <pl>Magazyn Bel</pl>
+        <fr>Stockage De Balles</fr>
+        <it>Magazzino Di Balle</it>
+        <es>Almacén De Pacas</es>
+    </title>
+	
+    <description>
+<en><![CDATA[
+This small building is used to store bales of all kinds
+Category: Storages
+Price: $35,000
+Monthly upkeep: $20
+Configurations: None
+Capacity: 400 Ballen
+
+Changelog: 1.0.1.0
+- Bales now also visually appear on the right side.
+
+
+]]></en>
+<de><![CDATA[
+Dieses kleine Gebäude dient zum Einlagern von Ballen jeglicher Art
+Category: Lager
+Preis: 35.000€
+Monatliche Unterhaltskosten: 20€
+Konfigurationen: Keine
+Kapazität: 400 bales
+
+Changelog: 1.0.1.0
+- Ballen erscheinen nun Visuell auch auf der Rechten Seite
+
+
+]]></de>
+<fr><![CDATA[
+Ce petit bâtiment sert à stocker des ballots de tous types.
+Catégorie : Entrepôts
+Prix : 35 000€
+Coûts mensuels d'entretien : 20€
+Configurations : Aucune"
+capacité: 400 balles
+
+Changelog: 1.0.1.0
+- Les balles apparaissent maintenant visuellement aussi sur le côté droit.
+
+
+]]></fr>
+
+    </description>
+    <iconFilename>icon_BaleStorage.png</iconFilename>
+    <multiplayer supported="true" />
+    <storeItems>
+        <storeItem xmlFilename="BaleStorage.xml"/>
+    </storeItems>
+
+  <l10n>
+    <text name="BS">
+        <en>Bale Storage</en>
+        <de>Ballenlager</de>
+        <fr>Stockage de balles</fr>
+    </text>
+    <text name="function_BS">
+        <en>In this bale storage, you can store up to 400 bales.</en>
+        <de>In diesem Ballenlager können sie bis zu 400 Ballen Einlagern.</de>
+        <fr>Dans cet entrepôt de balles, vous pouvez stocker jusqu'à 400 balles.</fr>
+    </text>
+</l10n>
+
+</modDesc>
